@@ -1,26 +1,28 @@
+# Java Calculator 🧮
 
-Java Calculator 🧮
+## About the Project
+This is my first Java programming project. It is a simple calculator application developed using Java.
 
-My first Java programming project!
+## Features
+- Addition (+)
+- Subtraction (-)
+- Multiplication (*)
+- Division (/)
+- Division by zero handling
 
-About
+## Technology Used
+- Java
+- JDK
 
-A simple calculator built using Java.
+## How to Run
+1. Download `Calculator.java`.
+2. Open the terminal in its folder.
+3. Compile the program:
+   `javac Calculator.java`
+4. Run the program:
+   `java Calculator`
 
-Features
-Addition (+)
-Subtraction (-)
-Multiplication (*)
-Division (/)
-Division by zero handling
-Technology Used
-Java
-JDK
-How to Run
-Download Calculator.java
-Open the terminal in its folder.
-Compile using javac Calculator.java
-Run using java Calculator
-Author
+## Author
+Java Developer Fresher
 
-My first GitHub project 🚀
+**My first GitHub project! 🚀**
